@@ -18,7 +18,13 @@ Hello! I'm Eps, an IT student and a simple coder who wants to learn, grow, and k
 
 <div align="center">
 
-<img src="skills.svg" alt="Skills marquee" width="100%"/>
+<img src="skills-language.svg" alt="Language" width="100%"/>
+<br/>
+<img src="skills-backend.svg" alt="Backend" width="100%"/>
+<br/>
+<img src="skills-framework.svg" alt="Framework" width="100%"/>
+<br/>
+<img src="skills-tools.svg" alt="Tools" width="100%"/>
 
 </div>
 
