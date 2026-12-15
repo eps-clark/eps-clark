@@ -24,6 +24,8 @@ Hello! I'm Eps, an IT student and a simple coder who wants to learn, grow, and k
 
 ## Contact
 
-[![GitHub](https://img.shields.io/badge/GitHub-eps--clark-F7B2C4?style=for-the-badge&logo=github&logoColor=7A2E4F)](https://github.com/eps-clark)
-[![X](https://img.shields.io/badge/X-Eps__Clark-FFD1DE?style=for-the-badge&logo=x&logoColor=7A2E4F)](https://x.com/Eps_Clark)
-![Discord](https://img.shields.io/badge/Discord-eps__clark-E8A0B4?style=for-the-badge&logo=discord&logoColor=7A2E4F)
+<div align="center">
+
+<img src="contact.svg" alt="Contact" width="100%"/>
+
+</div>
